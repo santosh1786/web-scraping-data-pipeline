@@ -16,6 +16,24 @@ pip install -r requirements.txt
 python main.py
 ```
 
+## Results
+
+- Automated ETL pipeline
+- Data validation and cleaning
+- Feature engineering with z-score normalization
+
+## Project Structure
+
+```
+├── main.py
+├── src/
+│   ├── data_loader.py
+│   ├── model.py
+│   └── utils.py
+├── requirements.txt
+└── README.md
+```
+
 ## License
 
 MIT
