@@ -1,1 +1,2 @@
 - 2019-09-27: Update dependencies
+- 2019-09-30: Minor code style improvements
