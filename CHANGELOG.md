@@ -1,2 +1,3 @@
 - 2019-09-27: Update dependencies
 - 2019-09-30: Minor code style improvements
+- 2019-10-14: Update .gitignore
